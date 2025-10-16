@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ติดต่อสอบถาม</title>
+  <style>
+    /* 🎨 Theme: Blue Minimal Modern */
+    :root {
+      --primary: #2196f3;
+      --primary-light: #e3f2fd;
+      --text-dark: #0d47a1;
+      --text-light: #ffffff;
+      --background: #f5faff;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--text-dark);
+    }
+
+    header {
+      background: var(--primary);
+      color: var(--text-light);
+      text-align: center;
+      padding: 1.5rem 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    nav {
+      background: var(--primary-light);
+      padding: 0.5rem 0;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: var(--primary);
+      color: var(--text-light);
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 70vh;
+      padding: 2rem;
+    }
+
+    .contact-box {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 2rem 3rem;
+      text-align: left;
+      max-width: 400px;
+      width: 100%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .contact-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .contact-box p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin: 0.8rem 0;
+    }
+
+    .contact-box strong {
+      color: var(--primary);
+    }
+
+    footer {
+      background: var(--primary);
+      color: var(--text-light);
+      text-align: center;
+      padding: 1rem 0;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+
+    @media (max-width: 480px) {
+      .contact-box {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ติดต่อสอบถาม</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">หน้าหลัก</a></li>
+      <li><a href="schedule.html">กำหนดการ</a></li>
+      <li><a href="registration.html">ลงทะเบียน</a></li>
+      <li><a href="payment.html">แจ้งชำระเงิน</a></li>
+      <li><a href="contact.html">ติดต่อ</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="contact-box">
+      <p><strong>ผู้ประสานงาน:</strong> อาจารย์บุ๊กเกอร์ Z</p>
+      <p><strong>โทร:</strong> 061-404-8162</p>
+      <p><strong>อีเมล:</strong> supakitsalee000777@gmail.com</p>
+      <p id="current-time"></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 ITEC3378</p>
+  </footer>
+
+  <script>
+    const now = new Date().toLocaleString("th-TH", {
+      dateStyle: "full",
+      timeStyle: "medium"
+    });
+    document.getElementById('current-time').textContent = "เวลาปัจจุบัน: " + now;
+  </script>
+</body>
+</html>
